@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="flutter.screen_saver_animated_zoom_effect" value="false" />
+    <boolean name="flutter.slideshow_animated_zoom_effect" value="false" />
+    <boolean name="flutter.screen_saver_fill_screen" value="false" />
+    <boolean name="flutter.slideshow_fill_screen" value="false" />
+    <string name="flutter.screen_saver_transition">fade</string>
+    <string name="flutter.slideshow_transition">fade</string>
+    <string name="flutter.screen_saver_video_playback">playMuted</string>
+    <string name="flutter.slideshow_video_playback">playMuted</string>
+    <int name="flutter.screen_saver_interval" value="20" />
+    <int name="flutter.slideshow_interval" value="20" />
+    <boolean name="flutter.slideshow_loop" value="true" />
+    <boolean name="flutter.slideshow_shuffle" value="true" />
+    <boolean name="flutter.has_accepted_terms" value="true" />
+    <boolean name="flutter.is_crashlytics_enabled" value="false" />
+    <boolean name="flutter.is_installed_app_access_allowed" value="true" />
+    <boolean name="flutter.transition_animation_scale" value="true" />
+    <boolean name="flutter.accelerometer_rotation" value="false" />
+    <string name="flutter.image_background">black</string>
+    <string name="flutter.theme_brightness">black</string>
+</map>

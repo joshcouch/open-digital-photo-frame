@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="gesture-down">display-notifications</string>
+    <boolean name="always-default-web-search-on-enter" value="false" />
+    <boolean name="freeze-history" value="false" />
+    <boolean name="pref-tags-menu" value="false" />
+    <boolean name="large-result-list-margins" value="false" />
+    <boolean name="force-portrait" value="false" />
+    <boolean name="lwp-touch" value="true" />
+    <boolean name="wp-drag-animate" value="false" />
+    <boolean name="enable-phone-history" value="false" />
+    <boolean name="force-shape" value="false" />
+    <string name="theme-wallpaper">default</string>
+    <boolean name="pref-hide-navbar" value="false" />
+    <boolean name="contact-pack-mask" value="true" />
+    <boolean name="icons-hide" value="false" />
+    <boolean name="history-hide" value="false" />
+    <string name="results-size">default</string>
+    <string name="gesture-left">display-apps</string>
+    <boolean name="root-mode" value="false" />
+    <boolean name="first-run-favorites" value="true" />
+    <string name="theme-separator">default</string>
+    <boolean name="enable-suggestions-keyboard" value="false" />
+    <boolean name="enable-settings" value="true" />
+    <boolean name="pref-hide-statusbar" value="false" />
+    <boolean name="pref-swap-kiss-button-with-menu" value="false" />
+    <boolean name="large-favorites-bar" value="true" />
+    <string name="gesture-up">display-keyboard</string>
+    <boolean name="pref-tags-menu-dismiss" value="false" />
+    <string name="contacts-shape">0</string>
+    <boolean name="call-contact-on-click" value="false" />
+    <boolean name="pref-rounded-list" value="false" />
+    <boolean name="history-onclick" value="false" />
+    <string name="number-of-display-elements">20</string>
+    <boolean name="enable-app-history" value="true" />
+    <boolean name="enable-search" value="true" />
+    <boolean name="large-search-bar" value="false" />
+    <boolean name="history-onkeyboard" value="false" />
+    <string name="theme-result-color">default</string>
+    <boolean name="exclude-favorites-apps" value="false" />
+    <boolean name="transparent-favorites" value="true" />
+    <set name="pref-fav-tags-list" />
+    <string name="adaptive-shape">0</string>
+    <boolean name="subicon-visible" value="true" />
+    <set name="pref-toggle-tags-list" />
+    <boolean name="pref-rounded-bars" value="true" />
+    <boolean name="display-keyboard" value="false" />
+    <string name="theme">transparent</string>
+    <string name="theme-shadow">default</string>
+    <string name="theme-bar-color">default</string>
+    <boolean name="favorites-hide" value="false" />
+    <boolean name="enable-shortcuts" value="true" />
+    <boolean name="pref-hide-circle" value="false" />
+    <boolean name="first-run-shortcuts" value="false" />
+    <boolean name="exclude-favorites-history" value="false" />
+    <boolean name="tags-visible" value="true" />
+    <string name="gesture-long-press">display-apps</string>
+    <string name="gesture-right">display-apps</string>
+    <boolean name="wp-animate-sides" value="false" />
+    <boolean name="lwp-drag" value="false" />
+    <boolean name="pref-fav-tags-drawable" value="false" />
+    <boolean name="wp-animate-center" value="true" />
+    <boolean name="pref-show-untagged" value="false" />
+    <boolean name="enable-contacts" value="true" />
+    <string name="history-mode">recency</string>
+    <boolean name="enable-favorites-bar" value="true" />
+    <boolean name="force-adaptive" value="true" />
+    <boolean name="enable-excluded-apps" value="false" />
+    <string name="icons-pack">default</string>
+    <boolean name="double-tap" value="false" />
+    <boolean name="pref-hide-search-bar-hint" value="false" />
+    <string name="favorite-apps-list">app://deckers.thibault.aves.libre/deckers.thibault.aves.MainActivity;app://com.android.settings/com.android.settings.Settings;</string>
+</map>

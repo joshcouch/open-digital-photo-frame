@@ -1,0 +1,15 @@
+# Sensitive rclone credentials (keep only rclone.conf.template)
+config/rclone.conf
+*.conf
+!config/rclone.conf.template
+
+# Large prebuilt binaries / APKs
+bin/rclone
+apps/*.apk
+
+# Python / uv / temporary media artifacts
+__pycache__/
+*.py[cod]
+.venv/
+temp_media/
+*.log

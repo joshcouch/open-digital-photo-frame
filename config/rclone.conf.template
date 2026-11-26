@@ -1,0 +1,20 @@
+# FrameOpen rclone Configuration Template
+# =======================================
+# To generate your own token, run on your laptop:
+#   rclone config
+# Name it: gdrive_frameo
+# Type: drive
+# Scope: drive (or drive.readonly)
+#
+# Once authorized, copy your configuration into this file or save to:
+#   ~/.config/rclone/rclone.conf (laptop)
+# And push to device:
+#   /data/local/tmp/.config/rclone/rclone.conf (frame)
+
+[gdrive_frameo]
+type = drive
+scope = drive.readonly
+token = {"access_token":"YOUR_ACCESS_TOKEN","token_type":"Bearer","refresh_token":"YOUR_REFRESH_TOKEN","expiry":"2026-10-12T00:00:00.000000+00:00"}
+shared_with_me = true
+client_id = 
+client_secret = 
